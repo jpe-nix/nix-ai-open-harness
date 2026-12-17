@@ -488,6 +488,22 @@
         "type": "github"
       }
     },
+    "cribl-app-plugins": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796679069,
+        "narHash": "sha256-f2thYZw8DlulJd3oQU8Qpr05fiu18TRJX9uPrdrw5po=",
+        "owner": "Cribl-Community",
+        "repo": "claude-cribl-app-plugins",
+        "rev": "fc3516e353f92aae93b34f456d11e2a83bd8eb2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Cribl-Community",
+        "repo": "claude-cribl-app-plugins",
+        "type": "github"
+      }
+    },
     "dashmotion": {
       "flake": false,
       "locked": {
@@ -576,11 +592,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1792823496,
-        "narHash": "sha256-Rfum5E0qITccB8BHKPDXgLYsyzTBzvK4ZL1JpWWZRYM=",
+        "lastModified": 1797157079,
+        "narHash": "sha256-jkoNk3DiPKxc+1/IfpGh0fiE1t++blIP1BNNlaUhSs8=",
         "owner": "JacobPEvans",
         "repo": ".github",
-        "rev": "5ad431c84dabc4d7faebf23a54630bf6efb3cd5b",
+        "rev": "2911fe8c8fe68d092bc295d0eb74ad99f54081c5",
         "type": "github"
       },
       "original": {
@@ -777,11 +793,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790898470,
-        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -1221,6 +1237,7 @@
     "home-manager": {
       "inputs": {
         "nixpkgs": [
+          "nix-ai",
           "pins",
           "nixpkgs"
         ]
@@ -1260,6 +1277,7 @@
     "home-manager-unstable": {
       "inputs": {
         "nixpkgs": [
+          "nix-ai",
           "pins",
           "nixpkgs-unstable"
         ]
@@ -1274,6 +1292,49 @@
       },
       "original": {
         "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager-unstable_2": {
+      "inputs": {
+        "nixpkgs": [
+          "pins",
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796531898,
+        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_2": {
+      "inputs": {
+        "nixpkgs": [
+          "pins",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792818383,
+        "narHash": "sha256-199i7ubVSXTMl+0AAlL7cVCXSjcI+jWByMcimYjeMX0=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "24f2190587513b9c2f73db112a17844ae912d965",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "release-26.05",
         "repo": "home-manager",
         "type": "github"
       }
@@ -1339,11 +1400,11 @@
     "jacobpevans-cc-plugins": {
       "flake": false,
       "locked": {
-        "lastModified": 1796553204,
-        "narHash": "sha256-xUPrBaLyMgkiVmoapTWfAmUQfTdDvEyzDtHJsVkQq/A=",
+        "lastModified": 1796856083,
+        "narHash": "sha256-fcp8XFeNUa/+U1QVoDn9YfXImmcKv0649IAGw61yYHs=",
         "owner": "JacobPEvans-ai",
         "repo": "claude-code-plugins",
-        "rev": "850415f60d4ccb63ee9bc1199eb2c0f48a2aaef1",
+        "rev": "f14d7d77e4dc32e3759be9dbffd4185a07afbb43",
         "type": "github"
       },
       "original": {
@@ -1617,6 +1678,7 @@
         "claude-channel-slack": "claude-channel-slack",
         "claude-code-plugins": "claude-code-plugins_2",
         "context-engineering-kit": "context-engineering-kit",
+        "cribl-app-plugins": "cribl-app-plugins",
         "dashmotion": "dashmotion",
         "daymade-claude-code-skills": "daymade-claude-code-skills",
         "drawio-skill": "drawio-skill",
@@ -1648,22 +1710,25 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "nixpkgs-unstable": "nixpkgs-unstable",
+        "nixpkgs-unstable": [
+          "nix-ai",
+          "pins",
+          "nixpkgs-unstable"
+        ],
         "orca-skills": "orca-skills",
+        "pins": "pins",
         "ponytail": "ponytail",
         "sheprd-skills": "sheprd-skills",
         "sre-skills": "sre-skills",
         "token-meter-src": "token-meter-src",
-        "trailofbits-skills": "trailofbits-skills",
-        "vct-cribl-cli": "vct-cribl-cli",
-        "vct-splunk-cli": "vct-splunk-cli"
+        "trailofbits-skills": "trailofbits-skills"
       },
       "locked": {
-        "lastModified": 1796580975,
-        "narHash": "sha256-qY7BfgZQJTJK72O7agS1xKApRSx6GBEsdQwHx3CEK20=",
+        "lastModified": 1797224392,
+        "narHash": "sha256-8XTP4xJpDSU1r6p0EHnrNM9Gk9BPo3OAGYcA+MYu/To=",
         "owner": "jpe-nix",
         "repo": "nix-ai",
-        "rev": "1ebab2a838c5cb8cd6e1477cedd1c49f56c6d88e",
+        "rev": "e248008517139422e367006e67eefc9d00380821",
         "type": "github"
       },
       "original": {
@@ -1687,13 +1752,13 @@
         "lastModified": 1792832837,
         "narHash": "sha256-9roACN0TYCVsoyaQvXl4LKIWGoBCdzxVSEO9JSM1td8=",
         "owner": "numtide",
-        "repo": "nix-ai-tools",
+        "repo": "llm-agents.nix",
         "rev": "688d92a2d0396506e8cde81f0bb63dec7e6d64db",
         "type": "github"
       },
       "original": {
         "owner": "numtide",
-        "repo": "nix-ai-tools",
+        "repo": "llm-agents.nix",
         "type": "github"
       }
     },
@@ -1741,16 +1806,19 @@
         ],
         "obsidian-skills": "obsidian-skills",
         "openai-codex": "openai-codex",
+        "pins": [
+          "nix-ai",
+          "pins"
+        ],
         "superpowers-marketplace": "superpowers-marketplace",
-        "vct-cribl-pack-validator-skills": "vct-cribl-pack-validator-skills",
         "visual-explainer-marketplace": "visual-explainer-marketplace"
       },
       "locked": {
-        "lastModified": 1796510892,
-        "narHash": "sha256-KxAKjBzBRcB+2QUOLGyh6vNghHoi46NuQml8AcMXlzc=",
+        "lastModified": 1796656619,
+        "narHash": "sha256-ilMNMp7Ca3qRXfwKrG5wwsk6MX24A563I2IUmZTcQiM=",
         "owner": "jpe-nix",
         "repo": "nix-claude-code",
-        "rev": "6aa83c4448f09bfa6f04f26b6d7668444d8df5de",
+        "rev": "f18002f4b4b3593558dfdf66f9c94ea513bf9a28",
         "type": "github"
       },
       "original": {
@@ -1817,6 +1885,29 @@
       }
     },
     "nix-darwin": {
+      "inputs": {
+        "nixpkgs": [
+          "nix-ai",
+          "pins",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792800221,
+        "narHash": "sha256-53jIZEWNh96irEXhsMZFoNhLJgGSU3nYl1i4wFQHAsU=",
+        "owner": "nix-darwin",
+        "repo": "nix-darwin",
+        "rev": "d31953cf55f9027a56e9be938daf5db8c5655663",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-darwin",
+        "ref": "nix-darwin-26.05",
+        "repo": "nix-darwin",
+        "type": "github"
+      }
+    },
+    "nix-darwin_2": {
       "inputs": {
         "nixpkgs": [
           "pins",
@@ -1955,6 +2046,22 @@
         "type": "github"
       }
     },
+    "nixos_2": {
+      "locked": {
+        "lastModified": 1796369363,
+        "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1795249095,
@@ -1988,11 +2095,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1796122893,
+        "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
         "type": "github"
       },
       "original": {
@@ -2019,6 +2126,22 @@
       }
     },
     "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1794217284,
+        "narHash": "sha256-Ya0ojDh1BF5zgyZRlehygC0ZvvEg2WaGZWn1xiNozmM=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "f4244ef33645badc8157562b5e80748929b396c2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1794217284,
         "narHash": "sha256-Ya0ojDh1BF5zgyZRlehygC0ZvvEg2WaGZWn1xiNozmM=",
@@ -2089,7 +2212,7 @@
         "nix-darwin": "nix-darwin",
         "nixos": "nixos",
         "nixpkgs": "nixpkgs_2",
-        "nixpkgs-unstable": "nixpkgs-unstable_2"
+        "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
         "lastModified": 1796602428,
@@ -2097,6 +2220,30 @@
         "owner": "jpe-nix",
         "repo": "jpe-nix-inputs-pins",
         "rev": "206948b813fd353eef6c5107ef9a414644a55c7f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jpe-nix",
+        "ref": "v0",
+        "repo": "jpe-nix-inputs-pins",
+        "type": "github"
+      }
+    },
+    "pins_2": {
+      "inputs": {
+        "home-manager": "home-manager_2",
+        "home-manager-unstable": "home-manager-unstable_2",
+        "nix-darwin": "nix-darwin_2",
+        "nixos": "nixos_2",
+        "nixpkgs": "nixpkgs_3",
+        "nixpkgs-unstable": "nixpkgs-unstable_2"
+      },
+      "locked": {
+        "lastModified": 1797182636,
+        "narHash": "sha256-F28fuMyvvVRt0RY0ZdyzpF/6/HwFLH7ro40JyMEuIBY=",
+        "owner": "jpe-nix",
+        "repo": "jpe-nix-inputs-pins",
+        "rev": "1e50403be6926c1e129c67ea54e8e7918926c82a",
         "type": "github"
       },
       "original": {
@@ -2136,7 +2283,7 @@
           "pins",
           "nixpkgs-unstable"
         ],
-        "pins": "pins"
+        "pins": "pins_2"
       }
     },
     "rust-overlay": {
@@ -2461,56 +2608,6 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "type": "github"
-      }
-    },
-    "vct-cribl-cli": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794971159,
-        "narHash": "sha256-SwzXwaxYR3uU/MYL4QoYGk9dN0iSl5JI+ejY5nT+qgs=",
-        "owner": "VisiCore",
-        "repo": "vct-cribl-cli",
-        "rev": "a0c12afb0d8bba59754d5b578ddccb3630a625b6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "VisiCore",
-        "ref": "main",
-        "repo": "vct-cribl-cli",
-        "type": "github"
-      }
-    },
-    "vct-cribl-pack-validator-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792016467,
-        "narHash": "sha256-MK7p50AjsQOf+g9e1zOuaP9Qf7icTnvM9nczqEHXxiE=",
-        "owner": "VisiCore",
-        "repo": "vct-cribl-pack-validator",
-        "rev": "f6b905fdace951e559a9bd3f494de77c521b41ad",
-        "type": "github"
-      },
-      "original": {
-        "owner": "VisiCore",
-        "repo": "vct-cribl-pack-validator",
-        "type": "github"
-      }
-    },
-    "vct-splunk-cli": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792840060,
-        "narHash": "sha256-cX9YjlrwQXmRSgvD4OeHpKnbbXUt3EnhXsLHZYdznpQ=",
-        "owner": "VisiCore",
-        "repo": "vct-splunk-cli",
-        "rev": "a2f4a5ccf279f82cfaa089b0f98f2c1e3deee592",
-        "type": "github"
-      },
-      "original": {
-        "owner": "VisiCore",
-        "ref": "main",
-        "repo": "vct-splunk-cli",
         "type": "github"
       }
     },
